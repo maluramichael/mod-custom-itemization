@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=mod-custom-itemization)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=mod-custom-itemization)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=mod-custom-itemization)
 <!-- links:end -->
 
 An [AzerothCore](https://www.azerothcore.org/) module (WotLK 3.3.5a) that adds a small,
@@ -59,6 +60,8 @@ All items bind on pickup and are sold only by Master Artificer.
 Clone into your AzerothCore `modules/` directory, rebuild the worldserver, and let the DB
 updater apply this module's SQL file on next boot. Then spawn the vendor with
 `.npc add 9001500` wherever you'd like it.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mod-custom-itemization).
 
 ## License
 
